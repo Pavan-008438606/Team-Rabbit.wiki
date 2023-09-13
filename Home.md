@@ -10,8 +10,8 @@ The game Math Kids is neither a sequel to any prior version nor a substitute for
 
 Product functions:
 
-* Main Screen: The application's initial panel presents navigation buttons like 'Mathematic Quiz’ for the player.
-* Adapt Questions Based on Difficulty Level: Users have the flexibility to select from three difficulty levels—intermediate, medium, or advanced—and then navigate the game content tailored to their chosen level.
-* Sound and Music: We offer sound settings and a delightful welcome music experience upon entering the game.
+* **Main Screen:** The application's initial panel presents navigation buttons like 'Mathematic Quiz’ for the player.
+* **Adapt Questions Based on Difficulty Level:** Users have the flexibility to select from three difficulty levels—intermediate, medium, or advanced—and then navigate the game content tailored to their chosen level.
+* **Sound and Music:** We offer sound settings and a delightful welcome music experience upon entering the game.
 
 
